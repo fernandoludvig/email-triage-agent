@@ -1,0 +1,29 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Variáveis de ambiente e segredos (NUNCA commitar)
+.env
+.env.local
+credentials.json
+token.json
+
+# Banco de dados local
+email_agent.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Sistema
+.DS_Store

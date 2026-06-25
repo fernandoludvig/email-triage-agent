@@ -1,0 +1,27 @@
+# API
+fastapi==0.138.0
+uvicorn==0.49.0
+httpx==0.28.1
+python-dotenv==1.2.2
+pydantic==2.13.4
+pydantic-settings==2.14.2
+
+# Agente LLM
+langchain-core==1.4.8
+langchain-openai==1.3.3
+openai==2.44.0
+
+# Gmail API
+google-auth==2.55.0
+google-auth-oauthlib==1.4.0
+google-auth-httplib2==0.4.0
+google-api-python-client==2.197.0
+
+# Telegram (alertas)
+python-telegram-bot==22.8
+
+# Banco (SQLite via SQLAlchemy)
+SQLAlchemy==2.0.51
+
+# Scheduler (polling automático)
+APScheduler==3.11.2
