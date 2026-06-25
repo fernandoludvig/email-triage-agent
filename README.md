@@ -13,7 +13,6 @@
      e substitua o link abaixo. Sugestão: usar https://www.cockos.com/licecap/ ou Kap. -->
 <p align="center">
   <img src="docs/demo.gif" alt="Demo do Email Triage Agent" width="800">
-  <br><em>👉 Adicione aqui o GIF de demonstração (docs/demo.gif)</em>
 </p>
 
 ---
